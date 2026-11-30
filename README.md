@@ -3,11 +3,7 @@
 </p>
 
 <div align="center">
-<h5>
-<em>Gengxu Li<sup>1</sup>, Yuan Wu<sup>1*</sup>, Yi Chang<sup>1,2,3</sup></em>
-<br><sup>1</sup> School of Artificial Intelligence, Jilin University &emsp; <sup>2</sup> Engineering Research Center of Knowledge-Driven Human-Machine Intelligence, MOE, China</br>
-<sup>3</sup> International Center of Future Science, Jilin University
-</h5>
+
 </div>
 
 <div align="center">
