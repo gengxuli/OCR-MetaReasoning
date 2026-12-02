@@ -439,14 +439,25 @@ Gengxu Li, Yuan Wu, and Yi Chang
 If you use OCR-MetaReasoning, please cite:
 
 ```bibtex
-@misc{li2026ocrmetareasoningbenchmarkevaluatingmetareasoning,
-  title         = {OCR-MetaReasoning Benchmark: Evaluating the Meta-Reasoning Ability of MLLMs in Text-Rich Image Understanding},
-  author        = {Gengxu Li and Yuan Wu and Yi Chang},
-  year          = {2026},
-  eprint        = {2608.30678},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  url           = {https://arxiv.org/abs/2608.30678}
+@inproceedings{li-etal-2026-ocr-metareasoning,
+    title = "{OCR}-{M}eta{R}easoning Benchmark: Evaluating the Meta-Reasoning Ability of {MLLM}s in Text-Rich Image Understanding",
+    author = "Li, Gengxu  and
+      Wu, Yuan  and
+      Chang, Yi",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.144/",
+    doi = "10.18653/2026.findings-emnlp.144",
+    pages = "2993--3033",
+    ISBN = "979-8-89176-462-0",
+    abstract = "Text-rich image understanding requires multimodal large language models (MLLMs) to organize OCR (Optical Character Recognition)-grounded evidence across words, layout, fields, charts, and visual correspondences. Existing evaluations often conflate extraction with reasoning and rarely test whether models follow the required reasoning direction: applying visible rules, abstracting hidden regularities, or recovering missing premises. We introduce OCR-MetaReasoning, a controlled single-image benchmark that treats deduction, induction, and abduction as distinct directions and separates final-answer correctness from reasoning-process compliance. The benchmark contains 1,500 verified samples in a balanced $3\times5$ taxonomy crossing three reasoning types with five OCR-object categories, along with reference reasoning steps, automatic answer scoring, the Meta-Reasoning Macro Score (MRMS), and the Reasoning Process Compliance Score (RPCS). Experiments with representative closed-source and open-source MLLMs show that OCR-grounded meta-reasoning remains far from saturated: models struggle with visible-rule application and layout-sensitive inference, while process-compliant rationales can accompany incorrect final answers under exact-match evaluation. The code is available at \url{https://github.com/gengxuli/OCR-MetaReasoning}."
 }
 ```
 
